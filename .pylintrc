@@ -1,0 +1,25 @@
+[MASTER]
+# Ignore test files, cache, and venv
+ignore=tests,__pycache__,.venv
+
+[MESSAGES CONTROL]
+# Disable rules that conflict with intentional design patterns:
+# C0415 — lazy imports for optional production deps (twilio, openai, deepgram, elevenlabs)
+# R0903 — service classes intentionally have few public methods
+# W0718 — broad Exception catch is acceptable in external service calls
+# E0401 — optional deps (twilio, openai, deepgram, elevenlabs, requests) not installed in CI
+disable=
+    C0415,
+    R0903,
+    W0718,
+    E0401
+
+[FORMAT]
+max-line-length=120
+
+[DESIGN]
+max-args=7
+max-attributes=10
+
+[SIMILARITIES]
+min-similarity-lines=6
